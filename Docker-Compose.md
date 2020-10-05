@@ -1,4 +1,4 @@
-In case you want to use [docker-compose](https://docs.docker.com/compose/gettingstarted/#step-3-define-services-in-a-compose-file) to mount a volume to persist the static mapping .json files, use the following example:
+In case you want to use [docker-compose](https://docs.docker.com/compose/gettingstarted/#step-3-define-services-in-a-compose-file) to mount a volume to **persist and read the static mapping .json files**, use the following example:
 
 
 ## docker-compose.yml
