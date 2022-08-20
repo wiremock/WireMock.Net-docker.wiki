@@ -1,6 +1,6 @@
 # Pages
 * [[Home]]
-* [[Commandline Aarguments]]
+* [[Commandline Arguments]]
 
 ## Docker Compose
 * [[Docker Compose]]
