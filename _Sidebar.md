@@ -4,4 +4,4 @@
 
 ## Docker Compose
 * persist static mappings
-  [[Docker Compose]]
+  - [[Docker Compose]]
