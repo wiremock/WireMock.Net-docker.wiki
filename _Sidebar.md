@@ -3,5 +3,7 @@
 * [[Commandline Arguments]]
 
 ## Docker Compose
-* persist static mappings
+* Persist Static Mappings.
+  Using
+  - [[Docker-Persist Static Mappings]]
   - [[Docker Compose]]
